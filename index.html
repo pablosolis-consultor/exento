@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="brand" href="#inicio" aria-label="eXento, inicio">
@@ -30,7 +31,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="contenido-principal">
     <section id="inicio" class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
@@ -98,7 +99,21 @@
     </section>
   </main>
 
-  <footer class="site-footer"><div class="container footer-inner"><a class="brand brand-footer" href="#inicio"><span class="brand-mark">e</span><span class="brand-name">Xento<span class="brand-dot">.</span></span></a><p>Contabilidad y gestión para transportistas.</p><p>© <span id="year"></span> eXento. Todos los derechos reservados.</p></div></footer>
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="#inicio" aria-label="eXento, volver al inicio"><span class="brand-mark">e</span><span class="brand-name">Xento<span class="brand-dot">.</span></span></a>
+        <p>Contabilidad y gestión para transportistas.</p>
+      </div>
+      <nav class="footer-projects" aria-label="Otros proyectos">
+        <h2>Conoce también</h2>
+        <a href="https://pablosolis-consultor.github.io/seguros/">Más Seguros</a>
+        <a href="https://pablosolis-consultor.github.io/links-pablosolis/">Perfil profesional</a>
+        <a href="https://pablosolis-consultor.github.io/pymetool/">PymeTool</a>
+      </nav>
+      <p class="footer-copyright">© <span id="year"></span> eXento. Todos los derechos reservados.</p>
+    </div>
+  </footer>
   <script src="script.js"></script>
 </body>
 </html>
