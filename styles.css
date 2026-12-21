@@ -34,3 +34,6 @@
   .network-footer-card .network-footer-visit{margin-top:auto;color:#0e7775;font-weight:800}
   @media(max-width:800px){.network-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media(max-width:480px){.network-footer{padding:34px 0}.network-footer-inner{width:calc(100% - 30px)}.network-footer-grid{grid-template-columns:1fr}.network-footer-card{min-height:0}}
+
+.site-footer .footer-layout{grid-template-columns:1fr auto}
+@media(max-width:850px){.site-footer .footer-layout{grid-template-columns:1fr auto}}
