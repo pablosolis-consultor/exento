@@ -37,3 +37,20 @@
 
 .site-footer .footer-layout{grid-template-columns:1fr auto}
 @media(max-width:850px){.site-footer .footer-layout{grid-template-columns:1fr auto}}
+
+
+/* Accesibilidad: respeta la preferencia del sistema por reducir el movimiento */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
