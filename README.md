@@ -1,6 +1,6 @@
 # eXento
 
-Sitio web de eXento: contabilidad, asesoría tributaria y gestión para emprendedores y pequeñas empresas del transporte de pasajeros en Chile.
+Sitio web de eXento: contabilidad, asesoría tributaria y gestión para emprendedores y pequeñas empresas del transporte de pasajeros en Chile. Como rubro secundario, aborda el transporte de carga por carretera y los vehículos de reparto. Incluye asesoría en seguros de transporte y carga.
 
 ## Stack
 
